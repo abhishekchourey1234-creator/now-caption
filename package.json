@@ -1,0 +1,15 @@
+{
+  "name": "now-caption",
+  "version": "1.0.0",
+  "description": "Now Caption — Free AI Auto-Captions, Hinglish Studio, Viral Clipper & 4K Watermark-Free Video Renderer",
+  "type": "module",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}

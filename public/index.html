@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Now Caption — Free AI Auto Captions, Hinglish Studio &amp; 4K Export</title>
+    <meta name="description" content="Now Caption: Every Pro auto-captioning feature unlocked free forever. 28+ kinetic templates, Hindi & Hinglish AI captions, Viral Clipper, Voice Enhancer & 4K watermark-free export." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Baloo+Bhai+2:wght@700;800&family=Bangers&family=Bebas+Neue&family=Fredoka:wght@600;700&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&family=Kalam:wght@700&family=Lilita+One&family=Luckiest+Guy&family=Montserrat:wght@600;700;800;900&family=Outfit:wght@600;700;800;900&family=Patrick+Hand&family=Playfair+Display:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&family=Press+Start+2P&family=Syne:wght@700;800&family=Unbounded:wght@700;800;900&display=swap" />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <div class="cosmic-bg" aria-hidden="true">
+      <div class="cosmic-orb orb-1"></div>
+      <div class="cosmic-orb orb-2"></div>
+      <div class="cosmic-grid"></div>
+    </div>
+
+    <!-- Top Glass Navigation -->
+    <header class="navbar">
+      <div class="nav-inner">
+        <a href="#home" class="brand" data-nav="home">
+          <span class="brand-logo" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none">
+              <defs>
+                <linearGradient id="ncGrad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#A855F7" />
+                  <stop offset="55%" stop-color="#6366F1" />
+                  <stop offset="100%" stop-color="#38BDF8" />
+                </linearGradient>
+              </defs>
+              <rect x="2" y="2" width="32" height="32" rx="10" fill="url(#ncGrad)" />
+              <path d="M11 23V13L18 20L25 13V23" stroke="#FFFFFF" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>Now Caption</strong>
+            <small>PRO UNLOCKED • ₹0</small>
+          </span>
+        </a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+          <button class="nav-link active" data-nav="home">Home</button>
+          <button class="nav-link" data-nav="studio">Studio</button>
+          <button class="nav-link" data-nav="templates">Templates <span class="pill-mini">28</span></button>
+          <button class="nav-link" data-nav="clipper">AI Clipper</button>
+        </nav>
+
+        <div class="nav-actions">
+          <span class="server-pill" id="server-status-pill" title="Backend FFmpeg Render Engine">Checking Engine…</span>
+          <button class="btn btn-primary" data-nav="studio">Open Studio Free →</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="app-main">
+      <!-- ==================== HOME / LANDING VIEW ==================== -->
+      <section id="view-home" class="view active">
+        <div class="hero container">
+          <div class="hero-copy">
+            <div class="hero-badge">
+              <span class="dot-live"></span>
+              100% Free Forever • Zero Watermark • Built for Indian Creators
+            </div>
+            <h1>
+              Viral AI Captions.<br />
+              <span class="serif-accent">Every Pro Feature,</span><br />
+              <span class="gradient-text">Completely Free.</span>
+            </h1>
+            <p class="hero-sub">
+              Generate animated Reels, Shorts &amp; YouTube captions in <strong>Hindi, Hinglish, English &amp; 10+ regional languages</strong>.
+              Includes 28+ kinetic 3D templates, local Whisper AI, Voice Enhancer, Auto SFX, AI Viral Clipper &amp; 4K 60fps export — at <strong>₹0</strong>.
+            </p>
+            <div class="hero-cta-row">
+              <button class="btn btn-primary btn-lg" data-nav="studio">Launch Now Caption Studio</button>
+              <button class="btn btn-ghost btn-lg" id="btn-hero-demo">▶ Try Demo Video Instant</button>
+            </div>
+            <div class="hero-stats">
+              <div class="stat"><strong>₹0 / mo</strong><span>All Pro Features Unlocked</span></div>
+              <div class="stat"><strong>28+ Styles</strong><span>3D Depth, Neon &amp; Devanagari</span></div>
+              <div class="stat"><strong>4K 60fps</strong><span>Zero Watermark MP4 + SRT</span></div>
+              <div class="stat"><strong>Private AI</strong><span>Runs Locally on Your Device</span></div>
+            </div>
+          </div>
+
+          <div class="hero-stage">
+            <div class="phone-frame">
+              <div class="phone-notch"></div>
+              <div class="phone-screen">
+                <div class="phone-gradient"></div>
+                <div class="phone-reels-ui">
+                  <span class="tag-live">NOW CAPTION • 4K</span>
+                  <div class="reels-side-icons">
+                    <span>♥ 48.2K</span>
+                    <span>💬 1.4K</span>
+                    <span>↗ Share</span>
+                  </div>
+                </div>
+                <div id="hero-caption-stage" class="hero-caption-stage"></div>
+              </div>
+              <div class="phone-controls">
+                <button class="chip active" data-hero-tpl="karaoke-pop">Karaoke Pop</button>
+                <button class="chip" data-hero-tpl="3d-depth-bold">3D Depth</button>
+                <button class="chip" data-hero-tpl="devanagari-bold">हिन्दी Bold</button>
+                <button class="chip" data-hero-tpl="neon-cyber">Neon Cyber</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Language & Script Showcase -->
+        <section class="section container">
+          <div class="section-head">
+            <span class="eyebrow">DESI SPEECH &amp; REGIONAL ENGINE</span>
+            <h2>Built for Hinglish, Hindi &amp; 12 Indian Scripts</h2>
+            <p>Click any language below to preview how Now Caption formats and animates regional scripts cleanly.</p>
+          </div>
+          <div id="language-pills" class="language-grid"></div>
+          <div class="language-preview-bar glass-card">
+            <span id="lang-preview-badge" class="badge-accent">Hinglish (India)</span>
+            <p id="lang-preview-text" class="lang-sample">Bhai honestly ye free trick sabko pata honi chahiye!</p>
+            <button class="btn btn-sm btn-primary" id="btn-use-lang-sample">Load in Studio →</button>
+          </div>
+        </section>
+
+        <!-- Pro Features Free Grid -->
+        <section class="section container">
+          <div class="section-head">
+            <span class="eyebrow">PRO SUITE — ₹0 FOREVER</span>
+            <h2>Everything Paid Apps Charge ₹1,199/mo For, Unlocked</h2>
+          </div>
+          <div class="features-grid">
+            <article class="feature-card glass-card">
+              <div class="f-icon">🎙️</div>
+              <h3>Free Browser Whisper AI</h3>
+              <p>Transcribe Hindi, Hinglish &amp; English right in your browser using Whisper AI — zero API key or credits needed.</p>
+            </article>
+            <article class="feature-card glass-card">
+              <div class="f-icon">⚡</div>
+              <h3>Smart Script Audio-Sync</h3>
+              <p>Paste your Hinglish script and snap words automatically onto real speech bursts detected via FFmpeg waveform VAD.</p>
+            </article>
+            <article class="feature-card glass-card">
+              <div class="f-icon">🎬</div>
+              <h3>4K 60fps FFmpeg Export</h3>
+              <p>Burn kinetic ASS subtitles directly into 720p, 1080p, 2K Quad HD &amp; 4K Ultra HD MP4 videos with zero watermark.</p>
+            </article>
+            <article class="feature-card glass-card">
+              <div class="f-icon">✂️</div>
+              <h3>AI Viral Hook Clipper</h3>
+              <p>Automatically scores high-retention 15s–45s segments by hook words, WPM &amp; audio energy for instant Shorts export.</p>
+            </article>
+            <article class="feature-card glass-card">
+              <div class="f-icon">🔊</div>
+              <h3>Voice Enhancer &amp; Auto SFX</h3>
+              <p>Studio noise reduction, compressor &amp; loudness normalization plus word-synced Pop, Click &amp; Whoosh effects.</p>
+            </article>
+            <article class="feature-card glass-card">
+              <div class="f-icon">💾</div>
+              <h3>Unlimited Local Vault</h3>
+              <p>Save unlimited caption projects in your browser IndexedDB and export clean .SRT, .VTT, and kinetic .ASS files anytime.</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- Comparison Table -->
+        <section class="section container">
+          <div class="section-head">
+            <span class="eyebrow">TRANSPARENT COMPARISON</span>
+            <h2>Paid Caption Platforms vs Now Caption</h2>
+          </div>
+          <div class="compare-wrap glass-card">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th>Pro Feature</th>
+                  <th>Paid Platforms (Capish / Captions)</th>
+                  <th class="col-highlight">Now Caption (Yours)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Monthly Price</td><td>₹249 – ₹1,199 / mo</td><td class="col-highlight"><strong>₹0 Forever</strong></td></tr>
+                <tr><td>Watermark-Free Exports</td><td>Paid plans only</td><td class="col-highlight"><strong>Unlimited Free</strong></td></tr>
+                <tr><td>4K Ultra HD &amp; 2K Quad HD</td><td>Pro tier (₹1,199/mo)</td><td class="col-highlight"><strong>Unlocked (720p–4K)</strong></td></tr>
+                <tr><td>28+ Kinetic &amp; 3D Templates</td><td>Locked behind Pro badge</td><td class="col-highlight"><strong>All 28 Unlocked</strong></td></tr>
+                <tr><td>AI Viral Hook Clipper</td><td>Separate ₹499–₹699/mo pack</td><td class="col-highlight"><strong>Built-in Free</strong></td></tr>
+                <tr><td>Voice Enhancer &amp; Auto SFX</td><td>Starter / Growth+</td><td class="col-highlight"><strong>Unlocked Free</strong></td></tr>
+                <tr><td>SRT / VTT / Kinetic ASS Export</td><td>Paid tiers</td><td class="col-highlight"><strong>Unlimited Free</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+
+      <!-- ==================== TEMPLATES GALLERY VIEW ==================== -->
+      <section id="view-templates" class="view">
+        <div class="container section">
+          <div class="section-head">
+            <span class="eyebrow">ALL 28 PRO TEMPLATES UNLOCKED</span>
+            <h2>Live Kinetic Caption Templates</h2>
+            <p>Every style is free, customizable, and renders crisply in both real-time preview and 4K MP4 export.</p>
+          </div>
+          <div class="filter-bar" id="gallery-filter-bar"></div>
+          <div class="gallery-grid" id="templates-gallery-grid"></div>
+        </div>
+      </section>
+
+      <!-- ==================== PRO STUDIO VIEW ==================== -->
+      <section id="view-studio" class="view">
+        <div class="studio-shell">
+          <!-- LEFT COLUMN: Media, AI Transcription & Segment Editor -->
+          <aside class="studio-panel studio-left glass-card">
+            <div class="panel-tabs">
+              <button class="p-tab active" data-left-tab="media">1. Media &amp; AI</button>
+              <button class="p-tab" data-left-tab="segments">2. Captions (<span id="seg-count-badge">0</span>)</button>
+              <button class="p-tab" data-left-tab="vault">3. Vault</button>
+            </div>
+
+            <!-- Left Tab: Media & AI -->
+            <div id="left-tab-media" class="tab-pane active">
+              <div class="upload-dropzone" id="upload-dropzone">
+                <input type="file" id="video-file-input" accept="video/*,audio/*" hidden />
+                <div class="upload-icon">🎬</div>
+                <strong id="upload-label">Drop Video / Audio or Click</strong>
+                <span>MP4, MOV, WebM, MKV • Up to 500MB • Watermark-Free</span>
+                <div class="upload-quick-btns">
+                  <button type="button" class="btn btn-sm btn-primary" id="btn-choose-file">Choose File</button>
+                  <button type="button" class="btn btn-sm btn-ghost" id="btn-load-sample">Load Demo Reel</button>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label">Language &amp; Script Mode</label>
+                <select id="studio-language" class="input"></select>
+              </div>
+
+              <div class="ai-box">
+                <div class="ai-box-head">
+                  <strong>Free AI Auto-Caption (No API Key)</strong>
+                  <span class="badge-free">100% FREE</span>
+                </div>
+                <select id="whisper-model-size" class="input" title="Whisper AI accuracy">
+                  <option value="base" selected>Balanced AI (Best for Hinglish &amp; Hindi)</option>
+                  <option value="tiny">Fast AI (Lighter download)</option>
+                </select>
+                <div class="ai-btn-grid">
+                  <button class="btn btn-sm btn-primary" id="btn-whisper-local" title="Runs OpenAI Whisper locally in your browser with zero API key">
+                    ✨ Auto-Caption (Free AI)
+                  </button>
+                  <button class="btn btn-sm btn-ghost" id="btn-mic-dictate" title="Live Speech Recognition">
+                    🎤 Live Mic Dictate
+                  </button>
+                </div>
+                <small style="color:var(--muted);font-size:0.74rem;line-height:1.35">
+                  Original Hinglish/Hindi speech transcribe karta hai (English translate nahi karta) — bina kisi API key ke.
+                </small>
+                <div id="ai-progress-wrap" class="progress-wrap hidden">
+                  <div class="progress-track"><div id="ai-progress-bar" class="progress-fill"></div></div>
+                  <small id="ai-progress-text">Initializing Free Whisper AI…</small>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <div class="field-row-between">
+                  <label class="field-label">Hinglish / Hindi Script Auto-Sync</label>
+                  <button class="link-btn" id="btn-import-srt-trigger">Import .SRT/.VTT</button>
+                  <input type="file" id="srt-file-input" accept=".srt,.vtt" hidden />
+                </div>
+                <textarea id="script-input" class="textarea" rows="4" placeholder="Paste your Hindi / Hinglish / English script here and click Sync to Video Audio…"></textarea>
+                <div class="btn-row">
+                  <button class="btn btn-sm btn-primary" id="btn-sync-script">⚡ Smart Sync to Speech</button>
+                  <button class="btn btn-sm btn-ghost" id="btn-to-hinglish">🔤 हिन्दी → Hinglish</button>
+                </div>
+                <button class="btn btn-sm btn-ghost" id="btn-format-hinglish">✨ Highlight Viral Hooks &amp; Emojis</button>
+              </div>
+            </div>
+
+            <!-- Left Tab: Caption Segments Editor -->
+            <div id="left-tab-segments" class="tab-pane">
+              <div class="seg-toolbar">
+                <button class="btn btn-sm btn-primary" id="btn-add-segment">+ Add Line</button>
+                <button class="btn btn-sm btn-ghost" id="btn-reflow-words">Reflow Words</button>
+              </div>
+              <div id="segments-list" class="segments-list"></div>
+            </div>
+
+            <!-- Left Tab: Project Vault -->
+            <div id="left-tab-vault" class="tab-pane">
+              <div class="seg-toolbar">
+                <input type="text" id="project-name-input" class="input" value="My Viral Reel" placeholder="Project name" />
+                <button class="btn btn-sm btn-primary" id="btn-save-project">Save</button>
+              </div>
+              <div id="vault-list" class="vault-list"></div>
+            </div>
+          </aside>
+
+          <!-- CENTER STAGE: Live Canvas Preview + Waveform Timeline -->
+          <section class="studio-center">
+            <div class="stage-topbar glass-card">
+              <div class="ratio-pills" id="aspect-ratio-pills"></div>
+              <div class="stage-toggles">
+                <label class="toggle-chip">
+                  <input type="checkbox" id="toggle-safe-zone" checked />
+                  <span>Safe Zones</span>
+                </label>
+                <label class="toggle-chip">
+                  <input type="checkbox" id="toggle-voice-enhance" />
+                  <span>Voice Enhancer</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="canvas-viewport" id="canvas-viewport">
+              <canvas id="preview-canvas" width="1080" height="1920"></canvas>
+              <div id="canvas-drag-hint" class="canvas-drag-hint">Drag caption vertically/horizontally to reposition</div>
+            </div>
+
+            <!-- Transport & Waveform Bar -->
+            <div class="transport-card glass-card">
+              <div class="transport-row">
+                <div class="transport-btns">
+                  <button class="btn btn-sm btn-ghost" id="btn-seek-back">-2s</button>
+                  <button class="btn btn-sm btn-primary" id="btn-play-pause">▶ Play</button>
+                  <button class="btn btn-sm btn-ghost" id="btn-seek-fwd">+2s</button>
+                </div>
+                <span class="timecode" id="timecode-display">00:00.0 / 00:10.0</span>
+                <div class="transport-extras">
+                  <select id="playback-rate" class="input input-xs">
+                    <option value="0.75">0.75x</option>
+                    <option value="1" selected>1.0x</option>
+                    <option value="1.25">1.25x</option>
+                  </select>
+                  <select id="sfx-mode" class="input input-xs" title="Word-Synced Auto SFX">
+                    <option value="off">SFX: Off</option>
+                    <option value="pop">SFX: Pop</option>
+                    <option value="click">SFX: Click</option>
+                    <option value="whoosh">SFX: Whoosh</option>
+                    <option value="ding">SFX: Hook Ding</option>
+                  </select>
+                </div>
+              </div>
+              <div class="waveform-wrap" id="waveform-wrap">
+                <canvas id="waveform-canvas" height="54"></canvas>
+                <div id="playhead-line" class="playhead-line"></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- RIGHT COLUMN: Templates, Style Controls & 4K Export -->
+          <aside class="studio-panel studio-right glass-card">
+            <div class="panel-tabs">
+              <button class="p-tab active" data-right-tab="templates">Templates</button>
+              <button class="p-tab" data-right-tab="customize">Customize</button>
+              <button class="p-tab" data-right-tab="export">Export 4K</button>
+            </div>
+
+            <!-- Right Tab: Templates -->
+            <div id="right-tab-templates" class="tab-pane active">
+              <div class="cat-pills" id="studio-cat-pills"></div>
+              <div id="studio-template-grid" class="mini-template-grid"></div>
+            </div>
+
+            <!-- Right Tab: Customize -->
+            <div id="right-tab-customize" class="tab-pane">
+              <div class="custom-grid">
+                <div class="field-group">
+                  <label class="field-label">Font Family</label>
+                  <select id="style-font" class="input"></select>
+                </div>
+                <div class="field-group">
+                  <label class="field-label">Animation Effect</label>
+                  <select id="style-anim" class="input">
+                    <option value="pop">Karaoke Pop</option>
+                    <option value="bounce">Wave Bounce</option>
+                    <option value="glow">Neon Glow</option>
+                    <option value="reveal">Word Reveal</option>
+                    <option value="slide">Slide Up</option>
+                    <option value="glitch">Glitch Pulse</option>
+                    <option value="karaoke">Box / Color Fill</option>
+                    <option value="static">Static Clean</option>
+                  </select>
+                </div>
+                <div class="field-group">
+                  <label class="field-label">Font Size (<span id="val-fontsize">64</span>px)</label>
+                  <input type="range" id="style-fontsize" min="28" max="110" value="64" />
+                </div>
+                <div class="field-group">
+                  <label class="field-label">Words Per Line (<span id="val-wpl">3</span>)</label>
+                  <input type="range" id="style-wpl" min="1" max="6" value="3" />
+                </div>
+                <div class="field-group">
+                  <label class="field-label">Vertical Pos (<span id="val-posy">74</span>%)</label>
+                  <input type="range" id="style-posy" min="12" max="90" value="74" />
+                </div>
+                <div class="field-group">
+                  <label class="field-label">Stroke Width (<span id="val-stroke">7</span>px)</label>
+                  <input type="range" id="style-stroke" min="0" max="16" value="7" />
+                </div>
+                <div class="color-row">
+                  <label>Base <input type="color" id="style-textcolor" value="#FFFFFF" /></label>
+                  <label>Active <input type="color" id="style-activecolor" value="#FACC15" /></label>
+                  <label>Hook <input type="color" id="style-accentcolor" value="#A855F7" /></label>
+                  <label>Stroke <input type="color" id="style-strokecolor" value="#09090B" /></label>
+                </div>
+                <div class="check-row" style="flex-wrap:wrap">
+                  <label><input type="checkbox" id="style-uppercase" /> UPPERCASE</label>
+                  <label><input type="checkbox" id="style-box-toggle" /> Background Pill</label>
+                  <label><input type="checkbox" id="style-autoemoji" checked /> Auto Emojis 🔥</label>
+                  <label><input type="checkbox" id="style-gradient-toggle" checked /> Gradient Text</label>
+                  <label><input type="checkbox" id="style-vignette" checked /> Bottom Shadow</label>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Tab: Export 4K -->
+            <div id="right-tab-export" class="tab-pane">
+              <div class="export-card">
+                <div class="export-badge">ALL PRO EXPORTS UNLOCKED • ₹0</div>
+                <div class="field-group">
+                  <label class="field-label">Resolution Quality</label>
+                  <select id="export-quality" class="input">
+                    <option value="720p">720p HD (Fast)</option>
+                    <option value="1080p" selected>1080p Full HD (Recommended)</option>
+                    <option value="2k">2K Quad HD (1440p)</option>
+                    <option value="4k">4K Ultra HD (2160p)</option>
+                  </select>
+                </div>
+                <div class="field-group">
+                  <label class="field-label">Frame Rate</label>
+                  <select id="export-fps" class="input">
+                    <option value="30" selected>30 fps (Standard)</option>
+                    <option value="60">60 fps (Ultra Smooth)</option>
+                  </select>
+                </div>
+
+                <button class="btn btn-primary btn-block" id="btn-export-mp4">
+                  🎬 Render Watermark-Free MP4 (FFmpeg)
+                </button>
+                <button class="btn btn-ghost btn-block" id="btn-export-webm">
+                  ⚡ Quick Browser WebM Render
+                </button>
+
+                <div id="export-progress-wrap" class="progress-wrap hidden">
+                  <div class="progress-track"><div id="export-progress-bar" class="progress-fill"></div></div>
+                  <small id="export-progress-text">Preparing FFmpeg render…</small>
+                </div>
+                <div id="export-download-box" class="download-box hidden"></div>
+
+                <hr class="divider" />
+                <label class="field-label">Subtitle &amp; Project Files (Free)</label>
+                <div class="sub-export-grid">
+                  <button class="btn btn-sm btn-ghost" id="btn-dl-srt">Download .SRT</button>
+                  <button class="btn btn-sm btn-ghost" id="btn-dl-vtt">Download .VTT</button>
+                  <button class="btn btn-sm btn-ghost" id="btn-dl-ass">Kinetic .ASS</button>
+                  <button class="btn btn-sm btn-ghost" id="btn-dl-json">Project .JSON</button>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ==================== AI VIRAL CLIPPER VIEW ==================== -->
+      <section id="view-clipper" class="view">
+        <div class="container section">
+          <div class="section-head">
+            <span class="eyebrow">AI VIRAL HOOK &amp; SHORTS CLIPPER — FREE</span>
+            <h2>Auto-Detect High-Retention Viral Clips</h2>
+            <p>Scores your video's captions, hook questions, Hinglish power words &amp; audio energy spikes to extract ready-to-post Shorts/Reels.</p>
+          </div>
+          <div class="clipper-toolbar glass-card">
+            <button class="btn btn-primary" id="btn-run-clipper">🔥 Analyze Current Video for Viral Hooks</button>
+            <button class="btn btn-ghost" data-nav="studio">← Back to Studio</button>
+          </div>
+          <div id="clipper-results" class="clipper-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Hidden video element backing Canvas compositor -->
+    <video id="source-video" crossorigin="anonymous" playsinline style="display:none"></video>
+
+    <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>
